@@ -36,10 +36,10 @@ if not exist "%TEMP%\7z.exe" call :fail "7z.exe absent"
 :: --- P1 ---
 call :p1
 :: --- P2 ---
-:: call :p2
-:: --- Run tweaks ---
-::call :run
-:: --- Tweaks ---
+call :p2
+:: --- Run vz tweaks ---
+call :run
+:: --- Chris Tweaks ---
 ::call :tweaks
 :: --- Windows / Office activation ---
 ::call :act
