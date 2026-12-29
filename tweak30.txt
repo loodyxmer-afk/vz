@@ -38,7 +38,7 @@ call :p1
 :: --- P2 ---
 call :p2
 :: --- Run vz tweaks ---
-call :run
+::call :run
 :: --- Chris Tweaks ---
 ::call :tweaks
 :: --- Windows / Office activation ---
